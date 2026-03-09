@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDITING username</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>your data editing start:@ <%=user.email%></h1>
+    
+    <form method="POST" action="/user/<%= user.id %>?_method=PATCH">
+        <textarea name="username" id="username"><%=user.username%></textarea>
+        <br><br>
+        <input type="password" name="password" placeholder="enter password">
+        <br><br>
+        <button>EDIT</button>
+    </form>
+    
+</body>
+</html>
